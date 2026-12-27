@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey, I'm Lokesh! 👋
 
-<!--
-**Lokesh12-06/Lokesh12-06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student from Hyderabad, India.
 
-Here are some ideas to get you started:
+I like working with technology, trying out new ideas, and building things on my own. I'm still learning and improving my skills, and I enjoy seeing what I can create along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A bit about me
+
+- 💻 Interested in software development and AI.
+- ☕ Spending time improving my Java and coding skills.
+- 🤖 Building my own AI assistant, JARVIS.
+- 🚀 Always up for learning something new and trying it out.
+
+### Technologies I use
+
+- Java
+- Python
+- FastAPI
+- Git & GitHub
+- Ollama
+
+### What I'm working towards
+
+Becoming a better developer by learning through practice, working on real projects, and turning my ideas into something useful.
+
+### Find me here
+
+- GitHub: [@Lokesh12-06](https://github.com/Lokesh12-06)
